@@ -1,7 +1,7 @@
 #Screen Transition Scheme
 ##Overall Scheme
 
-![Fig.1](https://raw.githubusercontent.com/SleepyDevelopersTeam/SuperPuperHardcoreGame/master/ScreenScheme.png)
+![Fig.1](https://raw.githubusercontent.com/SleepyDevelopersTeam/dupGame/master/ScreenScheme.png)
 
 On the figure, red line is for two-sided transition, black lines are labeled with their direction.
 
